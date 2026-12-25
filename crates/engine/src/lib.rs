@@ -1,7 +1,7 @@
-//! Event-driven planner/worker loop.
+//! Event-driven planner/worker loop primitives: intent frontier and wake scheduling.
 //!
-//! See DESIGN.md §2 (execution loop).
+//! See DESIGN.md §2 (execution loop) and "Concurrency model".
+//! Worker execution is not implemented yet (roadmap M3).
 
-pub mod scheduler;
 pub mod intent_queue;
-pub mod worker;
+pub mod scheduler;
