@@ -1,0 +1,19 @@
+[package]
+name = "seth-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "seth"
+path = "src/main.rs"
+
+[dependencies]
+seth-core = { path = "../crates/core" }
+seth-storage = { path = "../crates/storage" }
+seth-engine = { path = "../crates/engine" }
+clap.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
