@@ -1,6 +1,1 @@
-//! PostgreSQL persistence: dual-graph schema, migrations, repositories.
-//!
-//! See DESIGN.md §6.
-
-pub mod pool;
-pub mod repos;
+//! PostgreSQL persistence. Only the dual-graph schema exists (migrations/0001); repositories are not implemented yet (roadmap M1).
