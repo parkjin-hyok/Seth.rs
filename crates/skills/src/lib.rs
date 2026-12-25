@@ -1,8 +1,7 @@
-//! Skill registry and tool wrappers (nmap, nuclei, sqlmap, ...).
+//! Skill registry and the single policy-gated execution path.
 //!
-//! A skill declares its name, risk level, approval requirement, and
-//! scope-relevant action name. Enforcement is central (see
-//! `seth_core::policy`); a skill never calls the policy layer itself.
+//! A skill declares its name, action, risk and approval requirement. Skills never
+//! call the policy engine themselves: `registry::Gate::run` is the only way to
+//! execute one. Tool wrappers (nmap and others) are not implemented yet (roadmap M3).
 
 pub mod registry;
-pub mod nmap;
