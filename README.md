@@ -1,4 +1,4 @@
-Seth.rs
+# Seth.rs
 
 A clean-room, Rust-native modular multi-agent penetration-testing framework.
 
